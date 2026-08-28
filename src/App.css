@@ -1,5 +1,65 @@
 .App {
-  text-align: center;
+  text-align: left;
+}
+
+.App-main {
+  max-width: 32rem;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.App-main form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.App-main form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.App-main label {
+  font-weight: 600;
+}
+
+.App-main input,
+.App-main textarea {
+  font: inherit;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #8a8f98;
+  border-radius: 6px;
+}
+
+.App-main input[aria-invalid='true'],
+.App-main textarea[aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+.App-main p[role='alert'] {
+  margin: 0;
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.App-main p[role='status'] {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  background: #ecfdf3;
+  color: #067647;
+  border-radius: 6px;
+}
+
+.App-main button[type='submit'] {
+  align-self: flex-start;
+  font: inherit;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background: #175cd3;
+  color: #fff;
+  cursor: pointer;
 }
 
 .App-logo {
