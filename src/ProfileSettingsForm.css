@@ -1,0 +1,269 @@
+.settings-shell {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+  gap: 2rem;
+  width: min(960px, 100%);
+  padding: 2rem 1.25rem 3rem;
+}
+
+.profile-preview {
+  background: #16141f;
+  color: #f6f3ee;
+  border-radius: 1.25rem;
+  padding: 1.75rem 1.5rem;
+  height: fit-content;
+  position: sticky;
+  top: 1.5rem;
+}
+
+.avatar {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 1.1rem;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: linear-gradient(145deg, #f4b183, #c45c26);
+  color: #1a120c;
+  margin-bottom: 1.1rem;
+}
+
+.profile-preview h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.handle {
+  margin: 0.35rem 0 1rem;
+  color: #c8c0b4;
+  font-size: 0.95rem;
+}
+
+.preview-bio {
+  margin: 0 0 1.25rem;
+  color: #ece6dc;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.preview-meta {
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.preview-meta div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.preview-meta dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9d958a;
+}
+
+.preview-meta dd {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.settings-form {
+  background: #fff;
+  border: 1px solid #e6e1d8;
+  border-radius: 1.25rem;
+  padding: 1.75rem 1.5rem 1.5rem;
+  box-shadow: 0 12px 40px rgba(42, 32, 22, 0.06);
+}
+
+.form-header h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  letter-spacing: -0.02em;
+}
+
+.form-header p {
+  margin: 0.4rem 0 0;
+  color: #6b635a;
+}
+
+fieldset {
+  border: 0;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+legend {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a7f73;
+  margin-bottom: 0.85rem;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #3c342c;
+}
+
+.field-span {
+  grid-column: 1 / -1;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d9d2c7;
+  border-radius: 0.7rem;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  font-weight: 400;
+  color: #211c17;
+  background: #fcfaf7;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: 2px solid #c45c26;
+  outline-offset: 1px;
+  background: #fff;
+}
+
+.field input[aria-invalid='true'],
+.field textarea[aria-invalid='true'] {
+  border-color: #b42318;
+  background: #fff6f5;
+}
+
+.char-count {
+  justify-self: end;
+  font-weight: 500;
+  color: #8a7f73;
+  font-size: 0.78rem;
+}
+
+.field-error {
+  margin: 0;
+  color: #b42318;
+  font-weight: 500;
+  font-size: 0.8rem;
+}
+
+.toggle {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid #e6e1d8;
+  border-radius: 0.85rem;
+  margin-bottom: 0.65rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.toggle span {
+  display: grid;
+  gap: 0.15rem;
+  color: #6b635a;
+  font-size: 0.88rem;
+}
+
+.toggle strong {
+  color: #211c17;
+  font-size: 0.95rem;
+}
+
+.toggle input {
+  margin-top: 0.2rem;
+  accent-color: #c45c26;
+}
+
+.status {
+  margin: 1rem 0 0;
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.7rem;
+  font-size: 0.9rem;
+}
+
+.status-success {
+  background: #e8f6ee;
+  color: #0f5132;
+}
+
+.status-info {
+  background: #f4efe6;
+  color: #5c4a32;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.7rem;
+  margin-top: 1.25rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.7rem 1.15rem;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #c45c26;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #efeae2;
+  color: #3c342c;
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+  .settings-shell {
+    grid-template-columns: 1fr;
+    padding-top: 1.25rem;
+  }
+
+  .profile-preview {
+    position: static;
+  }
+
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column-reverse;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+}
